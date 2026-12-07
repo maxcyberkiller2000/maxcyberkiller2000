@@ -1,7 +1,7 @@
 import telebot
 
 TOKEN = "BOT_TOKEN"
-bot = telebot.TeleBot('9140026752:AAHCrRlbF2c3W_Lij7mFTAbrTx7T3q1ZMYw')
+bot = telebot.TeleBot('bot_token')
 
 # Основная клавиатура
 keyboard = telebot.types.ReplyKeyboardMarkup(resize_keyboard=True)
